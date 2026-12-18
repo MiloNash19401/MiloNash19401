@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm MiloNash19401 🌙
 
-<!--
-**MiloNash19401/MiloNash19401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software architect. Building one commit at a time.
 
-Here are some ideas to get you started:
+Open-source maintainer — TypeScript — native Finnish, learning Serbian — home labs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Spoken languages:** Speaks Turkish, Lithuanian & a bit of Russian
+
+**Off the clock:** I have rewritten this README more than once.
+
+**Off-screen:** Never far from puzzles. Trying to keep the plants alive.
+
+**Things I build with:** `Python, Go & Rust` · `Python & FastAPI` · `Haskell` · `Python & PyTorch` · `Rust & WebAssembly` · `TypeScript & React` · `Java`
+
+**A few things about me:** Software architect · Python & SQL.
+
+Thanks for stopping by!
